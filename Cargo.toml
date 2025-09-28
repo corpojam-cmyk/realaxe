@@ -1,0 +1,24 @@
+[package]
+name = "realaxe"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+axum = { version = "0.8.4", features = ["macros"] }
+surrealdb = { version = "2.3.10", features = ["kv-mem"] }
+
+tokio = { version = "1.47.1", features = ["full"] }
+serde = { version = "1.0.227", features = ["derive"] }
+serde_json = { version = "1.0.145" }
+tower-http = { version = "0.6.6", features = ["full"] }
+validator = { version = "0.20", features = ["derive"] }
+
+anyhow = "1.0.100"
+thiserror = "2.0.16"
+uuid = { version = "1.18.1", features = ["serde"] }
+dotenvy = "0.15"
+figment = { version = "0.10", features = ["toml", "env"] }
+
+tracing = "0.1.41"
+tracing-panic = "0.1.2"
+tracing-subscriber = { version = "0.3.20", features = ["env-filter", "registry", "fmt"] }
