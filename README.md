@@ -1,9 +1,8 @@
-
 # What ?
 CRUD web api for a single `Item` model using `Axum` and `SurrealDB` inspired by `gerust` template.
 
 ## Prerequisites
-* Rust (install via [rustup](https://rustup.rs))
+Rust (install via [rustup](https://rustup.rs))
 
 ## Project Structure
 ```
@@ -19,5 +18,4 @@ realaxe/src/
     └── state.rs    >  shared states like db connections etc
 
     The app uses `./application.conf` file to retrieve configuration settings.
-
 ```
